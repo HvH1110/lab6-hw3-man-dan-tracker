@@ -25,4 +25,4 @@ Lighthouse ≥ 95 and a deploy workflow.
 - [x] Task 3.3: Dashboard UI
 - [x] Task 3.4: Observability
 - [x] Task 3.5: CI/CD workflows
-- [ ] Task 3.6: README, Lighthouse and audit
+- [x] Task 3.6: README, Lighthouse and audit
