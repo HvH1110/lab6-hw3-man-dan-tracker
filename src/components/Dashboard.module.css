@@ -1,0 +1,370 @@
+.page {
+  max-width: 72rem;
+  margin: 0 auto;
+  padding: 1.25rem 1rem 3rem;
+}
+
+.header {
+  margin-bottom: 1.25rem;
+}
+
+.title {
+  margin: 0;
+  font-size: clamp(1.5rem, 4vw, 2.25rem);
+}
+
+.subtitle,
+.hint,
+.legend {
+  margin: 0.25rem 0 0;
+  color: var(--muted);
+  font-size: 0.9rem;
+}
+
+.grid {
+  display: grid;
+  gap: 1rem;
+  grid-template-columns: minmax(0, 1fr);
+}
+
+@media (min-width: 60rem) {
+  .grid {
+    grid-template-columns: minmax(0, 2fr) minmax(0, 3fr);
+    align-items: start;
+  }
+  .wide {
+    grid-column: 1 / -1;
+  }
+}
+
+.card,
+.streak {
+  min-width: 0;
+  background: var(--card);
+  border: 1px solid var(--line);
+  border-radius: 0.75rem;
+  padding: 1rem;
+}
+
+.streak {
+  border-color: var(--red);
+}
+
+.cardHeader {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.5rem 1rem;
+  align-items: center;
+  justify-content: space-between;
+}
+
+.cardTitle {
+  margin: 0;
+  font-size: 1.15rem;
+}
+
+.subTitle {
+  margin: 1rem 0 0.5rem;
+  font-size: 0.95rem;
+  color: var(--muted);
+}
+
+.bigNumber {
+  margin: 0.5rem 0 0.75rem;
+  display: flex;
+  align-items: baseline;
+  flex-wrap: wrap;
+  gap: 0.5rem;
+}
+
+.bigNumber strong {
+  font-size: 4rem;
+  line-height: 1;
+  color: var(--red);
+}
+
+.facts {
+  display: grid;
+  gap: 0.5rem;
+  margin: 0;
+}
+
+.facts div {
+  display: flex;
+  justify-content: space-between;
+  gap: 1rem;
+  border-top: 1px solid var(--line);
+  padding-top: 0.5rem;
+}
+
+.facts dt {
+  color: var(--muted);
+}
+
+.facts dd {
+  margin: 0;
+  text-align: right;
+}
+
+.alertBadge,
+.tag,
+.mood {
+  display: inline-block;
+  margin-left: 0.5rem;
+  padding: 0 0.5rem;
+  border-radius: 999px;
+  font-size: 0.75rem;
+  font-weight: 600;
+  vertical-align: middle;
+}
+
+.alertBadge {
+  background: var(--red);
+  color: #2b0505;
+}
+
+.tag {
+  background: var(--accent);
+  color: #0b1120;
+}
+
+.form {
+  display: flex;
+  gap: 0.4rem;
+  list-style: none;
+  margin: 0;
+  padding: 0;
+}
+
+.pill {
+  display: grid;
+  place-items: center;
+  width: 2rem;
+  height: 2rem;
+  border-radius: 0.4rem;
+  font-weight: 700;
+  color: #0b1120;
+}
+
+.pill[data-result='W'] {
+  background: var(--green);
+}
+
+.pill[data-result='D'] {
+  background: var(--amber);
+}
+
+.pill[data-result='L'] {
+  background: var(--red);
+}
+
+.selectLabel {
+  display: flex;
+  gap: 0.5rem;
+  align-items: center;
+  font-size: 0.9rem;
+}
+
+.selectLabel select {
+  font: inherit;
+  background: var(--card-2);
+  color: var(--text);
+  border: 1px solid var(--line);
+  border-radius: 0.4rem;
+  padding: 0.25rem 0.5rem;
+}
+
+.tableScroll {
+  overflow-x: auto;
+  margin-top: 0.75rem;
+}
+
+.table {
+  width: 100%;
+  border-collapse: collapse;
+  font-variant-numeric: tabular-nums;
+  font-size: 0.9rem;
+}
+
+.table th,
+.table td {
+  padding: 0.4rem 0.5rem;
+  text-align: right;
+  white-space: nowrap;
+}
+
+.table th[scope='row'],
+.table thead th:nth-child(2) {
+  text-align: left;
+  font-weight: 500;
+}
+
+.table thead th {
+  color: var(--muted);
+  font-weight: 600;
+  border-bottom: 1px solid var(--line);
+}
+
+.table abbr {
+  text-decoration: none;
+}
+
+.table tbody tr {
+  border-bottom: 1px solid var(--line);
+}
+
+.focusRow {
+  background: #3b1d2a;
+  outline: 2px solid var(--red);
+  outline-offset: -2px;
+}
+
+.dropRow {
+  background: #2a1620;
+}
+
+.dropSwatch {
+  display: inline-block;
+  width: 0.8rem;
+  height: 0.8rem;
+  margin-right: 0.25rem;
+  background: #2a1620;
+  border: 1px solid var(--red);
+  vertical-align: middle;
+}
+
+.up {
+  color: var(--green);
+}
+
+.down {
+  color: var(--red);
+}
+
+.primary {
+  font: inherit;
+  font-weight: 600;
+  min-height: 2.75rem;
+  padding: 0.5rem 1rem;
+  border: 0;
+  border-radius: 0.5rem;
+  background: var(--accent);
+  color: #0b1120;
+  cursor: pointer;
+}
+
+.primary:disabled {
+  background: var(--card-2);
+  color: var(--muted);
+  cursor: default;
+}
+
+.fixtures {
+  list-style: none;
+  margin: 0.75rem 0 0;
+  padding: 0;
+  display: grid;
+  gap: 0.25rem;
+}
+
+.fixtures li {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) 4rem minmax(0, 1fr);
+  gap: 0.5rem;
+  padding: 0.35rem 0.5rem;
+  border-radius: 0.4rem;
+}
+
+.fixtures li span:first-child {
+  text-align: right;
+}
+
+.focusFixture {
+  background: #3b1d2a;
+}
+
+.score {
+  text-align: center;
+  font-weight: 700;
+  font-variant-numeric: tabular-nums;
+}
+
+.liveStatus {
+  min-height: 1.5rem;
+  margin: 0.75rem 0 0;
+  color: var(--amber);
+}
+
+.stories {
+  list-style: none;
+  margin: 0.75rem 0 0;
+  padding: 0;
+  display: grid;
+  gap: 0.75rem;
+}
+
+.story {
+  background: var(--card-2);
+  border-radius: 0.5rem;
+  padding: 0.75rem;
+}
+
+.storyMeta {
+  margin: 0;
+  font-size: 0.85rem;
+  color: var(--muted);
+}
+
+.storyMeta strong {
+  color: var(--text);
+}
+
+.storyText {
+  margin: 0.35rem 0 0;
+}
+
+.mood {
+  background: var(--line);
+  color: var(--text);
+}
+
+.mood[data-mood='furious'] {
+  background: var(--red);
+  color: #2b0505;
+}
+
+.mood[data-mood='hopeful'] {
+  background: var(--green);
+  color: #052e16;
+}
+
+.panel {
+  min-height: 24rem;
+}
+
+.error {
+  border-color: var(--amber);
+}
+
+.srOnly {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  padding: 0;
+  margin: -1px;
+  overflow: hidden;
+  clip: rect(0, 0, 0, 0);
+  white-space: nowrap;
+  border: 0;
+}
+
+/* Phones: drop W/D/L (P, GD, points and change stay) so the whole table fits without scrolling. */
+@media (max-width: 30rem) {
+  .optional {
+    display: none;
+  }
+  .table th,
+  .table td {
+    padding: 0.4rem 0.3rem;
+  }
+}
