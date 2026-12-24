@@ -24,5 +24,5 @@ Lighthouse ≥ 95 and a deploy workflow.
 - [x] Task 3.2: Standings and streak engine
 - [x] Task 3.3: Dashboard UI
 - [x] Task 3.4: Observability
-- [ ] Task 3.5: CI/CD workflows
+- [x] Task 3.5: CI/CD workflows
 - [ ] Task 3.6: README, Lighthouse and audit

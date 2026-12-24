@@ -1,0 +1,5 @@
+# Man Dan FC Crisis Tracker
+
+> A dashboard for a fictional football club: its consecutive league losing streak, the relegation table and fan reactions. All clubs, results and fans are invented (Lab 06 / Homework 3).
+
+- [Season data (JSON)](data/season.json): clubs, every match with kick-off time and status (FT, POSTPONED, SCHEDULED), and fan reactions

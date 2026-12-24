@@ -4,6 +4,7 @@
 .env
 .env.*
 .idea/
+.lighthouseci/
 .mcp-scratch/
 .vscode/
 Thumbs.db
