@@ -20,7 +20,7 @@ Lighthouse ≥ 95 and a deploy workflow.
 ## Checklist
 
 - [x] Task 3.0: Write rules, WBS and AGENTS.md
-- [ ] Task 3.1: Scaffold toolchain
+- [x] Task 3.1: Scaffold toolchain
 - [ ] Task 3.2: Standings and streak engine
 - [ ] Task 3.3: Dashboard UI
 - [ ] Task 3.4: Observability
